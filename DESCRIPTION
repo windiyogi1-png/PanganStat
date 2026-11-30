@@ -1,0 +1,20 @@
+Package: PanganStat
+Title: Tools for Food Price Analysis
+Version: 0.1.0
+Authors@R: c(person("Windi Yogi", "Noviana", role = c("aut", "cre"), email = "windiyogi1@gmail.com", comment = c(ORCID = "0009-0002-7852-0009")),
+    person("Fadhlul", "Mubarak", role = "aut", email = "mubarakfadhlul@gmail.com", comment = c(ORCID = "0000-0001-7394-3817")))
+Description: Provides tools for food price comparison, correlation
+    analysis, commodity dependency analysis, lead-lag analysis, network
+    analysis, price shock detection, early warning, forecasting, forecast
+    accuracy evaluation, and report generation.
+License: GPL-3 
+Imports:
+    graphics,
+    grDevices,
+    stats,
+    utils
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
